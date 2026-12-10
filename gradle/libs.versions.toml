@@ -1,0 +1,15 @@
+[versions]
+bolt-bukkit = "1.2.86"
+bolt-common = "1.2.86"
+paper = "26.3.build.273-stable"
+
+# gradle plugins
+gradle-plugins = "2.0.0-beta.3"
+
+[libraries]
+platform-paper = { module = "io.papermc.paper:paper-api", version.ref = "paper" }
+bolt-bukkit = { module = "org.popcraft:bolt-bukkit", version.ref = "bolt-bukkit" }
+bolt-common = { module = "org.popcraft:bolt-common", version.ref = "bolt-common" }
+
+[plugins]
+paperPlugin = { id = "dev.siroshun.gradle.plugins.paper-plugin", version.ref = "gradle-plugins" }
