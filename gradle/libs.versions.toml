@@ -1,7 +1,7 @@
 [versions]
 bolt-bukkit = "1.2.86"
 bolt-common = "1.2.86"
-paper = "26.4.1.build.90-beta"
+paper = "26.4.1.build.91-beta"
 
 # gradle plugins
 gradle-plugins = "2.0.0-beta.3"
